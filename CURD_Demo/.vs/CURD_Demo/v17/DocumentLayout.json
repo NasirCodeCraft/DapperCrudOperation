@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|e:\\dotnetframwork\\dotnet\\curd_demo\\views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|solutionrelative:views\\student\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|e:\\dotnetframwork\\dotnet\\curd_demo\\views\\student\\student.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|solutionrelative:views\\student\\student.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|e:\\dotnetframwork\\dotnet\\curd_demo\\views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|solutionrelative:views\\student\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|e:\\dotnetframwork\\dotnet\\curd_demo\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|solutionrelative:views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|e:\\dotnetframwork\\dotnet\\curd_demo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|e:\\dotnetframwork\\dotnet\\curd_demo\\views\\home\\students.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|solutionrelative:views\\home\\students.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|e:\\dotnetframwork\\dotnet\\curd_demo\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|e:\\dotnetframwork\\dotnet\\curd_demo\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|e:\\dotnetframwork\\dotnet\\curd_demo\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|e:\\dotnetframwork\\dotnet\\curd_demo\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|e:\\dotnetframwork\\dotnet\\curd_demo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|e:\\dotnetframwork\\dotnet\\curd_demo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|e:\\dotnetframwork\\dotnet\\curd_demo\\repository\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|solutionrelative:repository\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|e:\\dotnetframwork\\dotnet\\curd_demo\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|solutionrelative:models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|e:\\dotnetframwork\\dotnet\\curd_demo\\repository\\istudentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|solutionrelative:repository\\istudentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|e:\\dotnetframwork\\dotnet\\curd_demo\\dbcontext\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{309259F3-397F-41AB-8F88-A1E320C2F851}|CURD_Demo.csproj|solutionrelative:dbcontext\\dappercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Students.cshtml",
+              "DocumentMoniker": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\Home\\Students.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Students.cshtml",
+              "ToolTip": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\Home\\Students.cshtml",
+              "RelativeToolTip": "Views\\Home\\Students.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T06:21:06.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T06:20:25.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\Student\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Delete.cshtml",
+              "ToolTip": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\Student\\Delete.cshtml",
+              "RelativeToolTip": "Views\\Student\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T05:55:54.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\Student\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Create.cshtml",
+              "ToolTip": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\Student\\Create.cshtml",
+              "RelativeToolTip": "Views\\Student\\Create.cshtml",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAwwB8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T05:55:44.012Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cshtml",
+              "DocumentMoniker": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\Student\\Student.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Student.cshtml",
+              "ToolTip": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\Student\\Student.cshtml",
+              "RelativeToolTip": "Views\\Student\\Student.cshtml",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAADUAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T05:55:34.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IStudentRepo.cs",
+              "DocumentMoniker": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Repository\\IStudentRepo.cs",
+              "RelativeDocumentMoniker": "Repository\\IStudentRepo.cs",
+              "ToolTip": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Repository\\IStudentRepo.cs",
+              "RelativeToolTip": "Repository\\IStudentRepo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T05:45:46.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StudentRepo.cs",
+              "DocumentMoniker": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Repository\\StudentRepo.cs",
+              "RelativeDocumentMoniker": "Repository\\StudentRepo.cs",
+              "ToolTip": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Repository\\StudentRepo.cs",
+              "RelativeToolTip": "Repository\\StudentRepo.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAACEAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T05:44:46.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-29T05:26:23.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T06:20:38.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T06:20:22.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\Student\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\Edit.cshtml",
+              "ToolTip": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\Student\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Student\\Edit.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAABQAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T05:56:18.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAACoAAAAAAAAAAAAwwEEAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T06:27:30.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAEAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-29T06:20:18.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Models\\Student.cs",
+              "ToolTip": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Models\\Student.cs",
+              "RelativeToolTip": "Models\\Student.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T05:44:36.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DapperContext.cs",
+              "DocumentMoniker": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\DBContext\\DapperContext.cs",
+              "RelativeDocumentMoniker": "DBContext\\DapperContext.cs",
+              "ToolTip": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\DBContext\\DapperContext.cs",
+              "RelativeToolTip": "DBContext\\DapperContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAADgvw8AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T05:26:01.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\DotNetFramwork\\DotNet\\CURD_Demo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAACAAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T05:16:10.089Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
